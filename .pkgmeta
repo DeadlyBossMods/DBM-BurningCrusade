@@ -2,6 +2,9 @@ package-as: DBM-Raids-BC
 changelog-title: DBM - The Burning Crusade mods
 enable-nolib-creation: no
 
+required-dependencies:
+  - deadly-boss-mods
+
 move-folders:
     DBM-Raids-BC/DBM-Outlands: DBM-Outlands
     DBM-Raids-BC/DBM-Raids-BC: DBM-Raids-BC
