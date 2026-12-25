@@ -19,6 +19,7 @@
 ## X-DBM-Mod-World-Boss: 1
 ## X-DBM-StatTypes: normal
 ## X-DBM-Mod-Name: World Bosses (BC)
+## X-DBM-Mod-Name-zhCN: 世界首领 (燃烧的远征)
 ## X-DBM-Mod-Name-koKR: 필드 보스 (불성)
 ## X-DBM-Mod-Name-ruRU: Мировые боссы (BC)
 ## X-DBM-Mod-Sort: 1003
