@@ -11,7 +11,7 @@ L:SetGeneralLocalization{
 }
 
 L:SetMiscLocalization{
-	DBM_KAZZAK_EMOTE_ENRAGE		= "%s 进入狂暴状态!"--Probalby won't be used, at least not long. Once spellid replaces it
+	DBM_KAZZAK_EMOTE_ENRAGE		= "%s 进入狂暴状态!"--Probalby won't be used, at least not long. Once spellid replaces it; zhCN unconfirmed
 }
 
 -- Doomwalker
@@ -22,5 +22,5 @@ L:SetGeneralLocalization{
 }
 
 L:SetMiscLocalization{
-	DBM_DOOMW_EMOTE_ENRAGE	= "%s 进入狂暴状态!"--Probalby won't be used, at least not long. Once spellid replaces it
+	DBM_DOOMW_EMOTE_ENRAGE	= "%s 进入狂暴状态!"--Probalby won't be used, at least not long. Once spellid replaces it; zhCN unconfirmed
 }
